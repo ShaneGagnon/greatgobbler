@@ -8,17 +8,17 @@ const Registration = () => (
     <h3>Details</h3>
     <p>
       Registration is now open! <a href='https://runsignup.com/Race/NH/Nashua/GreatGobbler5k' target='_blank' rel="noopener noreferrer">here</a>.
-      Online registration closes when we reach capacity. If there are still spots available, in-person registration will take place on Wednesday, November 27th in the Nashua South cafeteria from 10:00am to 5:00pm AND race day morning at Nashua South until 7:30am.
+      Online registration closes when we reach capacity. We no longer offer in-person registration, but we can assist with online registration if needed on Wednesday, November 26th in the Nashua South cafeteria from 10:00am to 5:00pm if spots are still available.
     </p>
     <h3>Cost</h3>
     <p>
-    EARLY BIRD PRICING NOW AVAILBLE THROUGH AUGUST 31ST
+    EARLY BIRD PRICING NOW AVAILBLE THROUGH SEPTEMBER 7TH
       <br />
       $25.00 Adults (18 and older)
       <br />
       $20.00 Youth (17 and younger)
       <br />
-      Regular pricing September 1st - November 27th
+      Regular pricing September 7th - November 26th
       <br />
       $30.00 Adults (18 and older)
       <br />
